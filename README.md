@@ -118,9 +118,15 @@
 │   ├── stage-02/
 │   │   ├── task.pdf
 │   │   └── solution.png
-│   └── stage-03/
-│       ├── task.pdf
-│       └── solution.png
+│   ├── stage-03/
+│   │   ├── task.pdf
+│   │   └── solution.png
+│   ├── stage-05/
+│   │   ├── README.md
+│   │   └── task-instruction.md
+│   └── stage-06/
+│       ├── README.md
+│       └── task-instruction.md
 └── assets/
     ├── readme/
     │   ├── stage-1.png
